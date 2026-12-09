@@ -1,13 +1,13 @@
 {
  "dschungel": {
-  "w": 1024,
-  "h": 559,
+  "w": 2576,
+  "h": 1449,
   "tag": [
-   0.52,
-   0.42,
-   0.31,
-   0.38,
-   0.24,
+   0.57,
+   0.39,
+   0.18,
+   0.18,
+   0.18,
    0.18
   ],
   "nacht": [
@@ -19,7 +19,7 @@
    0.18
   ],
   "platzhalter": true,
-  "nachtPlatzhalter": true
+  "nachtPlatzhalter": false
  },
  "meer": {
   "w": 1024,
