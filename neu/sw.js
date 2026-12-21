@@ -1,6 +1,6 @@
 // Service Worker: App-Hülle vorab, Bilder beim ersten Ansehen, Server-Anfragen nie aus dem Cache.
-const V = "fp2-475a9f2d3a";
-const SHELL = ["./","index.html","app.js","app.css","manifest.webmanifest","assets/icon.svg","teile/chunk-3H7XMPKA.js","teile/chunk-EA32WJLR.js","teile/chunk-KWVGRCVP.js","teile/chunk-MR3NYB42.js","teile/chunk-ZDOS2IBK.js","teile/einstellungen-JBAOOZHL.js","teile/erfassen-GQIAENUK.js","teile/update-KVEE5LKC.js"];
+const V = "fp2-06810e711c";
+const SHELL = ["./","index.html","app.js","app.css","manifest.webmanifest","assets/icon.svg","teile/chunk-6IU46CZS.js","teile/chunk-77KTOJXU.js","teile/chunk-ACK5QWDM.js","teile/chunk-NLFFQGB5.js","teile/chunk-SPP6TJ44.js","teile/einstellungen-EYLQL7Y7.js","teile/erfassen-PR53A26U.js","teile/menue-AAYBKROZ.js","teile/update-LX4KK74P.js"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith("fp2-") && k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", (e) => {

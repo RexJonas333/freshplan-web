@@ -1,11 +1,12 @@
 {
-  "code": 3,
-  "name": "2.0.3",
+  "code": 4,
+  "name": "2.0.4",
   "url": "https://rexjonas333.github.io/freshplan-web/Sustaina-Vorschau.apk",
-  "date": "2026-12-09",
+  "date": "2026-12-22",
   "notes": [
-    "Neuer Name: Sustaina, Kühlschrank-Logo",
-    "Vorrat mit Kühlschrank-Symbol",
-    "Updates jetzt direkt in der App"
+    "Update-Fenster öffnet sich von selbst, Update-Knopf im Menü",
+    "Neues Menü oben links",
+    "Ernährung: Kalorien und 18 Nährwerte",
+    "Ausgaben, Rückblick und Erfolge"
   ]
 }
