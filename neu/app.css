@@ -841,6 +841,8 @@ textarea.input { padding: 12px var(--s4); line-height: 1.4; resize: vertical; }
 /* Kennzahlen nebeneinander, solange der Betrag in eine Zeile passt, sonst untereinander */
 .stats { display: flex; flex-wrap: wrap; gap: var(--s2); } .stat { flex: 1 1 0; min-width: min-content; padding: 12px 14px; } .stat b { white-space: nowrap; font-size: clamp(19px, 5.6vw, 24px); }
 .wish b, .wish small, .badges b, .badges small, .badges span { hyphens: auto; overflow-wrap: anywhere; }
+/* Lebensmittelbilder sind 128 px groß: nie breiter als 64 px zeigen, sonst werden sie auf dem Handy unscharf */
+.pane .shelf .tile__img img { box-sizing: border-box; width: min(74%, 92px); padding: 14px; }
 
 /* ── Fenster (25.11.2026): modernes Haus, schmaler weißer Rahmen, Aussicht hinter getönter Scheibe.
    Alles in den Bereichen steht direkt auf dem Glas, in sauberer weißer Schrift, die wie Marker wirkt.
