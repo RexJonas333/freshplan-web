@@ -1,12 +1,11 @@
 {
-  "code": 4,
-  "name": "2.0.4",
+  "code": 5,
+  "name": "2.0.5",
   "url": "https://rexjonas333.github.io/freshplan-web/Sustaina-Vorschau.apk",
   "date": "2026-12-22",
   "notes": [
-    "Update-Fenster öffnet sich von selbst, Update-Knopf im Menü",
-    "Neues Menü oben links",
-    "Ernährung: Kalorien und 18 Nährwerte",
-    "Ausgaben, Rückblick und Erfolge"
+    "Wochenplan: „Worauf hast du Lust?“ stellt Gerichte und Einkaufsliste zusammen",
+    "Rückrufe, Preisvergleich aus deinen Bons, Garten mit Laden, Hilfe im Menü",
+    "Tägliche Erinnerung und Spruch, einstellbar im Profil"
   ]
 }

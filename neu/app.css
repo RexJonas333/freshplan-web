@@ -697,6 +697,86 @@ html, body { height: 100%; overflow: hidden; }
 .menu-btn__dot { position: absolute; top: 3px; right: 3px; width: 11px; height: 11px; border-radius: 50%; background: #e2513a; box-shadow: 0 0 0 2px #fff; }
 .row--update .plist__ic { background: var(--leaf); color: #fff; }
 
+/* ── Woche, Rückrufe, Preise, Garten, Hilfe (2.0.5) ── */
+.seg--top { margin-top: var(--s4); margin-bottom: var(--s5); }
+.say { display: block; width: 100%; padding: 0; min-height: 44px; border: 0; background: none; color: inherit; text-align: left; font: 500 17px/1.4 var(--font); }
+.recall, .weekcard { display: flex; align-items: center; gap: var(--s3); width: 100%; text-align: left; font: inherit; color: inherit; border: 0; }
+.recall > span, .weekcard > span { flex: 1; min-width: 0; }
+.recall b, .weekcard b { display: block; font-size: 16px; }
+.recall small, .weekcard small { font-size: 14px; color: var(--ink-3); }
+.row__img--l { width: 56px !important; height: 56px !important; object-fit: cover; font-size: 14px; }
+.plist__ic.is-warn { background: var(--berry); color: #fff; }
+
+.wk__intro { display: flex; flex-direction: column; gap: var(--s4); }
+.wk__intro b { font-size: 19px; }
+.wk__intro p { margin-top: 4px; font-size: 14.5px; line-height: 1.45; }
+.wk__miss { display: flex; align-items: center; gap: var(--s3); }
+.wk__miss > div { flex: 1; min-width: 0; }
+.wk__miss .muted { font-size: 14px; }
+.wk__head { display: flex; align-items: center; justify-content: space-between; min-height: 44px; }
+.wk__head h2 { font-size: 18px; font-weight: 700; letter-spacing: -.02em; }
+.wk__empty { width: 100%; min-height: 48px; border: 1.5px dashed var(--line-2); border-radius: var(--r-s); background: none; color: var(--ink-3); font: 500 15px var(--font); }
+.wk__row { display: flex; align-items: center; gap: var(--s2); min-height: 68px; }
+.wk__row.is-done .wk__main { opacity: .7; }
+.wk__main { flex: 1; min-width: 0; display: flex; align-items: center; gap: var(--s3); padding: 4px 0; border: 0; background: none; color: inherit; text-align: left; font: inherit; }
+.wk__main > span { min-width: 0; }
+.wk__main b { display: block; font-size: 16px; line-height: 1.25; }
+.wk__main small { display: block; font-size: 13.5px; color: var(--ink-3); }
+.wk__img { width: 60px; height: 60px; flex: none; border-radius: 12px; object-fit: cover; border: 3px solid #fff; background: #fff; box-shadow: 0 1px 5px rgba(0, 0, 0, .25); font-size: 15px; overflow: hidden; }
+.wk__card { display: flex; flex-direction: column; gap: var(--s3); padding: var(--s4); border-radius: var(--r-m); background: var(--surface); }
+.wk__card .wk__img, .wish { box-shadow: none; }
+.wk__tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.wk__tags:empty { display: none; }
+.wk__tags span { display: inline-flex; align-items: center; gap: 4px; padding: 4px 9px; border-radius: 99px; background: var(--surface-2); color: var(--ink-2); font-size: 13px; }
+.wk__tags .ic { width: 13px; height: 13px; stroke-width: 2.4; }
+.wk__tags .no { color: var(--ink-3); background: none; box-shadow: inset 0 0 0 1px var(--line-2); }
+.wishes { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--s3); }
+.wish { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-height: 104px; padding: var(--s4); border: 0; border-radius: var(--r-m); background: var(--surface); color: var(--ink); text-align: left; font: inherit; }
+.wish .ic { width: 22px; height: 22px; margin-bottom: 6px; color: var(--leaf); }
+.wish b { font-size: 15.5px; } .wish small { font-size: 13px; line-height: 1.3; color: var(--ink-3); }
+.wish[aria-pressed="true"] { background: var(--mint-50); box-shadow: inset 0 0 0 2px var(--leaf); }
+.wish__on { position: absolute; top: 10px; right: 10px; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: var(--leaf); }
+.wish__on .ic { width: 14px; height: 14px; margin: 0; color: var(--paper); stroke-width: 3; }
+.zrow small { color: var(--ink-3); font-size: 13px; }
+
+.switch { display: flex; align-items: center; justify-content: space-between; gap: var(--s4); width: 100%; min-height: 56px; padding: 0 var(--s4); border: 0; border-radius: var(--r-m); background: var(--surface); color: var(--ink); font: 600 16px var(--font); text-align: left; }
+.switch i { position: relative; flex: none; width: 50px; height: 30px; border-radius: 99px; background: var(--ink-3); transition: background-color .18s; }
+.switch i::after { content: ""; position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: #fff; transition: transform .18s var(--e-out); }
+.switch[aria-checked="true"] i { background: var(--leaf); }
+.switch[aria-checked="true"] i::after { transform: translateX(20px); }
+
+.recall__h { font: 700 20px/1.25 var(--font); overflow-wrap: anywhere; }
+.facts-dl { margin: 0; } .facts-dl > div { padding: 10px 0; box-shadow: inset 0 -1px 0 var(--line); }
+.facts-dl dt { font-size: 13px; color: var(--ink-3); } .facts-dl dd { margin: 2px 0 0; font-size: 15px; line-height: 1.45; white-space: pre-line; overflow-wrap: anywhere; }
+a.btn { text-decoration: none; }
+
+.price { display: flex; gap: var(--s3); align-items: flex-start; padding: 10px 0; box-shadow: inset 0 -1px 0 var(--line); }
+.price img { width: 44px; height: 44px; border-radius: 10px; background: #fff; padding: 3px; }
+.price > div { flex: 1; min-width: 0; } .price small { font-size: 12.5px; color: var(--ink-3); }
+.price__s { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 14.5px; font-variant-numeric: tabular-nums; }
+.price__s .is-best { font-weight: 700; color: var(--leaf); }
+.links { display: flex; flex-wrap: wrap; gap: var(--s2); } .links .chip { display: inline-flex; align-items: center; text-decoration: none; color: var(--ink); }
+
+.garden { flex: none; border-radius: var(--r-l); overflow: hidden; background: linear-gradient(#cfe5ef, #eaf4ea 46%); }
+.garden__sky { display: flex; align-items: flex-end; justify-content: space-around; min-height: 104px; padding: var(--s4) var(--s4) 0; }
+.garden__sky .deco { width: 64px; height: 64px; } .garden__sky .deco--baum, .garden__sky .deco--gewaechshaus { width: 92px; height: 92px; }
+.garden__bed { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 12px; background: linear-gradient(#6b4a32, #553a27); }
+.plot { position: relative; aspect-ratio: 1; display: grid; place-items: center; border-radius: 12px; background: rgba(0, 0, 0, .2); box-shadow: inset 0 3px 6px rgba(0, 0, 0, .25); }
+.plot img { width: 46%; background: #fff; border-radius: 10px; padding: 3px; } .plot--2 img { width: 64%; } .plot--3 img { width: 82%; }
+.plot small { position: absolute; right: 5px; bottom: 4px; min-width: 20px; padding: 1px 5px; border-radius: 99px; background: #fff; color: #3a2a1d; font: 700 12px/1.4 var(--font); text-align: center; }
+.shop__ic { flex: none; width: 48px; height: 48px; display: grid; place-items: center; } .shop__ic .deco { width: 44px; height: 44px; }
+
+.tour { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--s4); }
+.tour li { display: flex; gap: var(--s4); align-items: flex-start; } .tour b { font-size: 16px; } .tour p { font-size: 14.5px; color: var(--ink-2); }
+.faq details { box-shadow: inset 0 -1px 0 var(--line); }
+.faq summary { display: flex; align-items: center; justify-content: space-between; gap: var(--s3); min-height: 54px; font-weight: 600; font-size: 15.5px; cursor: pointer; list-style: none; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary .ic { flex: none; width: 18px; transform: rotate(90deg); transition: transform .18s; } .faq details[open] summary .ic { transform: rotate(-90deg); }
+.faq p { padding: 0 0 var(--s4); font-size: 15px; line-height: 1.5; color: var(--ink-2); }
+.garden__sky:empty { min-height: 48px; }
+[data-theme="dark"] .garden { background: linear-gradient(#16283a, #22352f 46%); }
+[data-theme="dark"] .garden__bed { background: linear-gradient(#4a3425, #38271b); }
+
 /* ── Fenster (25.11.2026): modernes Haus, schmaler weißer Rahmen, Aussicht hinter getönter Scheibe.
    Alles in den Bereichen steht direkt auf dem Glas, in sauberer weißer Schrift, die wie Marker wirkt.
    Eingabefelder, Blätter und Ebenen sind fast deckendes Milchglas mit dunkler Schrift. ── */

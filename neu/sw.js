@@ -1,6 +1,6 @@
 // Service Worker: App-Hülle vorab, Bilder beim ersten Ansehen, Server-Anfragen nie aus dem Cache.
-const V = "fp2-06810e711c";
-const SHELL = ["./","index.html","app.js","app.css","manifest.webmanifest","assets/icon.svg","teile/chunk-6IU46CZS.js","teile/chunk-77KTOJXU.js","teile/chunk-ACK5QWDM.js","teile/chunk-NLFFQGB5.js","teile/chunk-SPP6TJ44.js","teile/einstellungen-EYLQL7Y7.js","teile/erfassen-PR53A26U.js","teile/menue-AAYBKROZ.js","teile/update-LX4KK74P.js"];
+const V = "fp2-362b1dd93d";
+const SHELL = ["./","index.html","app.js","app.css","manifest.webmanifest","assets/icon.svg","teile/chunk-4GIVVHCV.js","teile/chunk-77KTOJXU.js","teile/chunk-7YX6BM55.js","teile/chunk-BCF7D7H5.js","teile/chunk-FKJTHPCB.js","teile/chunk-GECYYTAO.js","teile/chunk-LHYOJONN.js","teile/chunk-SJCQYCW2.js","teile/chunk-TNWWJ6ZS.js","teile/chunk-VKS5CZKK.js","teile/chunk-XGMJJATM.js","teile/chunk-XX2ZRERC.js","teile/chunk-YOU4XIUM.js","teile/chunk-YZWBAMLW.js","teile/einstellungen-PPEZQYGL.js","teile/erfassen-XDRNJF5T.js","teile/extras-3E3NUEQ3.js","teile/menue-6SS4AKAY.js","teile/update-NOD4D2NV.js","teile/woche-Z5CWA3MA.js"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => { e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k.startsWith("fp2-") && k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener("fetch", (e) => {
