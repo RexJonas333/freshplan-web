@@ -830,12 +830,17 @@ textarea.input { padding: 12px var(--s4); line-height: 1.4; resize: vertical; }
 /* Vier Ziele im Fächer: zwei Reihen auf schmalen Handys */
 .fan { flex-wrap: wrap; justify-content: center; width: min(94vw, 460px); }
 .fan button:nth-child(4) { animation-delay: 120ms; }
-@media (max-width: 479px) { .fan { width: 236px; } .fan button { width: 112px; min-height: 100px; } }
+@media (max-width: 479px) { .fan { display: grid; width: max-content; max-width: 94vw; grid-template-columns: repeat(2, minmax(112px, auto)); } .fan button { width: auto; min-height: 100px; padding: 8px; } }
 .auth .btn--ghost, .btn-row--3 .btn--ghost, .form-err .btn--ghost { color: var(--ink); }
 .pcard__av { background: var(--act) !important; color: var(--act-on) !important; }
 /* Inhalte in rollenden Bereichen nie zusammendrücken: Gruppen schneiden sonst Zeilen ab */
 .drawer__body > *, .layer__body > *, .sheet__body > * { flex-shrink: 0; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="hell"]) .garden { background: linear-gradient(#16283a, #22352f 46%); } :root:not([data-theme="hell"]) .garden__bed { background: linear-gradient(#4a3425, #38271b); } }
+/* Große Systemschrift: Raster dürfen schrumpfen, lange Wörter trennen */
+.wishes, .badges { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+/* Kennzahlen nebeneinander, solange der Betrag in eine Zeile passt, sonst untereinander */
+.stats { display: flex; flex-wrap: wrap; gap: var(--s2); } .stat { flex: 1 1 0; min-width: min-content; padding: 12px 14px; } .stat b { white-space: nowrap; font-size: clamp(19px, 5.6vw, 24px); }
+.wish b, .wish small, .badges b, .badges small, .badges span { hyphens: auto; overflow-wrap: anywhere; }
 
 /* ── Fenster (25.11.2026): modernes Haus, schmaler weißer Rahmen, Aussicht hinter getönter Scheibe.
    Alles in den Bereichen steht direkt auf dem Glas, in sauberer weißer Schrift, die wie Marker wirkt.

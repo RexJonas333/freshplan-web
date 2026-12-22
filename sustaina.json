@@ -1,11 +1,11 @@
 {
-  "code": 6,
-  "name": "2.0.6",
+  "code": 7,
+  "name": "2.0.7",
   "url": "https://rexjonas333.github.io/freshplan-web/Sustaina-Vorschau.apk",
   "date": "2026-12-22",
   "notes": [
-    "Konto mit Sicherung und Abgleich zwischen deinen Geräten, freiwillig",
-    "Haushalt: Vorrat, Einkaufsliste und Wochenplan gemeinsam, auch mit Version 1",
-    "Markt mit Karte und Nachrichten, Freunde mit Bestenliste, Rezepte per Link"
+    "Konto, Haushalt, Freunde und Markt mit Karte und Nachrichten",
+    "Wochenplan spart beim Einkauf mehr und zeigt den Preis je Portion",
+    "Besser lesbar bei großer Schrift und auf schmalen Handys"
   ]
 }
