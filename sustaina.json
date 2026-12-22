@@ -1,11 +1,11 @@
 {
-  "code": 5,
-  "name": "2.0.5",
+  "code": 6,
+  "name": "2.0.6",
   "url": "https://rexjonas333.github.io/freshplan-web/Sustaina-Vorschau.apk",
   "date": "2026-12-22",
   "notes": [
-    "Wochenplan: „Worauf hast du Lust?“ stellt Gerichte und Einkaufsliste zusammen",
-    "Rückrufe, Preisvergleich aus deinen Bons, Garten mit Laden, Hilfe im Menü",
-    "Tägliche Erinnerung und Spruch, einstellbar im Profil"
+    "Konto mit Sicherung und Abgleich zwischen deinen Geräten, freiwillig",
+    "Haushalt: Vorrat, Einkaufsliste und Wochenplan gemeinsam, auch mit Version 1",
+    "Markt mit Karte und Nachrichten, Freunde mit Bestenliste, Rezepte per Link"
   ]
 }

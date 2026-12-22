@@ -1,1 +1,0 @@
-import{a,b}from"./chunk-TNWWJ6ZS.js";import"./chunk-4GIVVHCV.js";import"./chunk-XX2ZRERC.js";import"./chunk-BCF7D7H5.js";import"./chunk-FKJTHPCB.js";import"./chunk-GECYYTAO.js";import"./chunk-7YX6BM55.js";import"./chunk-VKS5CZKK.js";export{b as Woche,a as useRecipe};
